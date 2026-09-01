@@ -1,5 +1,5 @@
 # About Me:
-Aspiring AI researcher from Iran, specializing in machine learning, deep learning, and computer vision.<br> BS in Computer Engineering (Software) from Azad University, Shiraz (2018-2023), with strong focus on AI, data science, and algorithms.<br> Currently researching Synthetic Aperture Radar (SAR) Automatic Target Recognition using neural networks—preparing papers for publication by 2026.<br> GitHub portfolio: ML projects in Python, PyTorch, TensorFlow, Keras, Scikit-learn—replicating deep learning papers and building models.
+Aspiring AI researcher from Iran, specializing in machine learning, deep learning, and computer vision.<br> BS in Computer Engineering (Software) from Azad University, Shiraz (2018-2023), with strong focus on AI, data science, and algorithms.<br> Currently researching Synthetic Aperture Radar (SAR) Automatic Target Recognition using neural networks—preparing papers for publication by 2027.<br> GitHub portfolio: ML projects in Python, PyTorch, TensorFlow, Keras, Scikit-learn—replicating deep learning papers and building models.
 
 
 ## Socials:
